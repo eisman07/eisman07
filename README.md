@@ -8,8 +8,6 @@ I'm building **Emplem Studio**, a desktop app for automating recurring tasks. In
 
 *TypeScript · React · Rust · Tauri* · [Project website](https://emplem.at/)
 
-![Emplem Studio workflow editor showing five connected steps from a button press through Gmail and conditional logic to a desktop notification.](https://emplem.at/assets/studio/flows-full.webp)
-
 ## Other projects
 
 ### PixelBoard
